@@ -1,0 +1,658 @@
+# Build Advanced Deriv Trading Bot
+
+Create a production-ready Deriv Trading Bot using:
+
+## Advanced Charting System
+
+Create a professional live trading chart system similar to TradingView.
+
+### Chart Types
+
+Support two chart modes:
+
+1. Live OHLC Candlestick Chart
+2. Live Tick Chart
+
+### Chart Switcher
+
+Add chart toggle buttons:
+
+* Candlestick Chart
+* Tick Chart
+
+Users can switch instantly without page refresh.
+
+### Live Candlestick Chart
+
+Display:
+
+* Open
+* High
+* Low
+* Close
+
+Timeframes:
+
+* 1 Tick
+* 5 Ticks
+* 10 Ticks
+* 15 Ticks
+* 30 Ticks
+* 60 Ticks
+* 1 Minute
+* 2 Minutes
+* 5 Minutes
+* 10 Minutes
+
+Features:
+
+* Zoom
+* Pan
+* Crosshair
+* Price scale
+* Time scale
+* Fullscreen mode
+* Auto-scroll
+* Auto-fit
+
+### Live Tick Chart
+
+Display every incoming tick from Deriv WebSocket.
+
+Features:
+
+* Real-time update
+* Tick speed visualization
+* Tick direction coloring
+* Tick momentum
+* Tick trend detection
+* Tick volatility meter
+
+### Chart Library
+
+Use Lightweight Charts or TradingView Lightweight Charts.
+
+Requirements:
+
+* Fast rendering
+* WebSocket integration
+* Mobile responsive
+* Smooth updates
+
+### Indicators Overlay
+
+Candlestick Chart Indicators:
+
+Trend:
+
+* EMA 20
+* EMA 50
+* EMA 100
+* EMA 200
+* SuperTrend
+
+Momentum:
+
+* RSI
+* MACD
+* Stochastic RSI
+* CCI
+
+Volatility:
+
+* Bollinger Bands
+* ATR
+* Keltner Channel
+
+Support:
+
+* Support Levels
+* Resistance Levels
+* Trendlines
+* Fibonacci Retracement
+
+Smart Money:
+
+* BOS
+* CHOCH
+* FVG
+* Liquidity Zones
+
+### Tick Chart Indicators
+
+Tick-based EMA
+
+Tick RSI
+
+Tick Momentum
+
+Tick Velocity
+
+Tick Acceleration
+
+Tick Volatility Index
+
+Digit Frequency Analyzer
+
+Last Digit Heatmap
+
+Even/Odd Tracker
+
+Over/Under Tracker
+
+### Signal Visualization
+
+Display on chart:
+
+BUY Signal:
+
+* Green Arrow
+* Entry Price
+* Signal Score
+
+SELL Signal:
+
+* Red Arrow
+* Entry Price
+* Signal Score
+
+### Trade Visualization
+
+Show:
+
+* Entry Point
+* Exit Point
+* Stake
+* Profit/Loss
+* Duration
+* Strategy Used
+
+### Multi-Market Charts
+
+Allow switching between:
+
+* Volatility 10
+* Volatility 25
+* Volatility 50
+* Volatility 75
+* Volatility 100
+* Volatility 10 (1s)
+* Volatility 25 (1s)
+* Volatility 50 (1s)
+* Volatility 75 (1s)
+* Volatility 100 (1s)
+
+### Dashboard Layout
+
+Top:
+
+* Market Selector
+* Timeframe Selector
+* Chart Type Selector
+
+Center:
+
+* Large Interactive Chart
+
+Right Panel:
+
+* Active Signals
+* Trade Controls
+* Open Positions
+
+Bottom Panel:
+
+* Tick Stream
+* Recent Trades
+* Signal History
+
+### Real-Time Data Storage
+
+Store in SQLite:
+
+ticks table:
+
+* id
+* symbol
+* quote
+* timestamp
+
+candles table:
+
+* id
+* symbol
+* timeframe
+* open
+* high
+* low
+* close
+* timestamp
+
+signals table:
+
+* id
+* market
+* signal_type
+* score
+* strategy
+* timestamp
+
+### Performance Requirements
+
+* Less than 100ms chart update latency
+* Real-time WebSocket streaming
+* Automatic reconnect
+* Historical candle loading
+* Historical tick loading
+* Chart state persistence
+
+### Extra Feature
+
+Replay Mode
+
+Allow user to:
+
+* Replay historical ticks
+* Replay historical candles
+* Backtest strategies visually
+* Step forward candle-by-candle
+* Step forward tick-by-tick
+
+### AI Signal Layer
+
+Draw:
+
+* Buy Zones
+* Sell Zones
+* Strong Confluence Areas
+* High Probability Entries
+* Market Trend Direction
+
+on both Tick and Candlestick charts in real time.
+
+
+
+Frontend:
+
+* Pure HTML5
+* Vanilla JavaScript (ES6+)
+* Responsive Dashboard
+* No frameworks
+
+Backend:
+
+* PHP 8+
+* SQLite Database
+* REST API architecture
+* WebSocket connection to Deriv API
+
+Database:
+
+* SQLite
+
+Bot Name:
+
+* Quantum Deriv Trader Pro
+
+Supported Markets:
+
+* Volatility 10 Index
+* Volatility 25 Index
+* Volatility 50 Index
+* Volatility 75 Index
+* Volatility 100 Index
+* Volatility 10 (1s)
+* Volatility 25 (1s)
+* Volatility 50 (1s)
+* Volatility 75 (1s)
+* Volatility 100 (1s)
+
+Contract Types:
+
+* Rise/Fall
+* Higher/Lower
+* Over/Under
+* Digits Even/Odd
+* Digits Matches/Differs
+* Digits Over/Under
+
+Trade Durations:
+
+* 1 Tick
+* 2 Ticks
+* 3 Ticks
+* 5 Ticks
+* 10 Ticks
+* 15 Ticks
+* 20 Ticks
+* 30 Ticks
+* 60 Ticks
+* 2 Minutes
+* 5 Minutes
+* 10 Minutes
+
+Stake Settings:
+
+* Minimum Stake = 0.35
+* User configurable
+* Fixed stake mode
+* Percentage risk mode
+
+Risk Management:
+
+* Daily loss limit
+* Daily profit target
+* Maximum consecutive losses
+* Maximum consecutive wins
+* Maximum open trades
+* Account protection mode
+* Equity drawdown protection
+* Auto stop trading after loss threshold
+* Auto stop trading after profit target
+
+Manual Trading Mode:
+
+* Buy Call button
+* Buy Put button
+* Market selection
+* Duration selection
+* Stake selection
+* Trade confirmation
+* Real-time chart
+
+Auto Trading Mode:
+
+* Fully automated
+* Enable/disable strategies
+* Enable/disable markets
+* Trade only during valid signals
+* Trade frequency control
+* Cooldown between trades
+
+Signal Quality System:
+Each signal receives a score from 0-100.
+
+Only trade if score exceeds configurable threshold.
+
+Example:
+
+* Minimum score = 80
+
+Confluence Engine:
+Generate signals only when multiple indicators agree.
+
+Indicators:
+
+Trend Indicators:
+
+* EMA 20
+* EMA 50
+* EMA 100
+* EMA 200
+* SuperTrend
+* VWAP
+
+Momentum Indicators:
+
+* RSI
+* Stochastic RSI
+* MACD
+* CCI
+* Momentum Oscillator
+
+Volatility Indicators:
+
+* Bollinger Bands
+* ATR
+* Keltner Channel
+
+Volume Indicators:
+
+* Tick Volume Analysis
+* OBV
+
+Price Action:
+
+* Support and Resistance
+* Trendline Breakout
+* Range Breakout
+* Market Structure
+* Higher High
+* Higher Low
+* Lower High
+* Lower Low
+
+Candlestick Patterns:
+
+* Bullish Engulfing
+* Bearish Engulfing
+* Hammer
+* Shooting Star
+* Morning Star
+* Evening Star
+* Doji
+* Pin Bar
+
+Smart Money Concepts:
+
+* Break Of Structure
+* Change Of Character
+* Liquidity Sweep
+* Fair Value Gap
+
+AI Signal Filter:
+Create a weighted scoring engine.
+
+Example Weights:
+
+Trend:
+
+* EMA Alignment = 15 points
+* SuperTrend = 10 points
+
+Momentum:
+
+* RSI = 10 points
+* MACD = 10 points
+
+Volatility:
+
+* Bollinger = 10 points
+
+Price Action:
+
+* Structure Break = 15 points
+* Support Resistance = 10 points
+
+Candlestick Confirmation:
+
+* Pattern Match = 10 points
+
+Smart Money:
+
+* BOS/CHOCH = 10 points
+
+Maximum Score:
+100 points
+
+Trade only when:
+Score >= User Threshold
+
+Signal Trade Count:
+Allow user to define:
+
+Trades Per Signal:
+
+* 1
+* 2
+* 3
+* 5
+* 10
+
+Examples:
+
+If signal strength > 95:
+Execute 5 trades.
+
+If signal strength > 90:
+Execute 3 trades.
+
+If signal strength > 80:
+Execute 1 trade.
+
+Strategy Modules:
+
+Strategy 1:
+EMA Trend Following
+
+Rules:
+
+* EMA20 > EMA50 > EMA100
+* RSI > 55
+* MACD bullish
+* Buy Rise
+
+Strategy 2:
+RSI Reversal
+
+Rules:
+
+* RSI below 25
+* Bullish candle
+* Support zone
+* Buy Rise
+
+Strategy 3:
+Bollinger Rejection
+
+Rules:
+
+* Price touches lower band
+* RSI oversold
+* Bullish engulfing
+* Buy Rise
+
+Strategy 4:
+Breakout Strategy
+
+Rules:
+
+* Resistance breakout
+* Volume expansion
+* EMA confirmation
+
+Strategy 5:
+Smart Money Strategy
+
+Rules:
+
+* Liquidity sweep
+* BOS confirmation
+* FVG entry
+
+Strategy 6:
+Scalping Strategy
+
+Rules:
+
+* 1 tick to 5 ticks
+* Fast EMA crossover
+* Momentum confirmation
+
+Martingale Options:
+
+* Disabled by default
+* Multiplier configurable
+* Safety limits required
+
+Compounding Mode:
+
+* Optional
+* Percentage growth
+* Auto lot sizing
+
+Dashboard Features:
+
+Live Metrics:
+
+* Balance
+* Equity
+* Profit
+* Loss
+* Win Rate
+* Current Streak
+* Total Trades
+* Today's Trades
+
+Trade History:
+
+* Entry
+* Exit
+* Stake
+* Profit
+* Strategy
+* Market
+* Timestamp
+
+Analytics:
+
+* Win Rate by Strategy
+* Win Rate by Market
+* Profit by Day
+* Profit by Month
+* Equity Curve
+
+Database Tables:
+
+users
+settings
+markets
+signals
+strategies
+trades
+trade_history
+performance
+risk_management
+
+Logging:
+
+* API logs
+* Trade logs
+* Error logs
+* Strategy logs
+
+Security:
+
+* Input validation
+* SQL prepared statements
+* CSRF protection
+* Session security
+* API key encryption
+
+Deriv API Features:
+
+* Authorization
+* Tick streaming
+* Proposal requests
+* Buy contracts
+* Sell contracts
+* Open contract monitoring
+* Reconnection system
+* Heartbeat monitoring
+
+Code Requirements:
+
+* Modular architecture
+* OOP PHP
+* Clean JavaScript modules
+* Detailed comments
+* Error handling
+* Production-ready structure
+* Install guide
+* SQLite schema
+* Complete source code
+
+Output:
+Generate all project files, folders, database schema, PHP backend, JavaScript frontend, HTML dashboard, CSS styling, API integration, trading engine, signal engine, risk management engine, and deployment instructions.
+
+This prompt is detailed enough for an AI coding assistant to generate a large-scale Deriv trading bot architecture with manual and automated trading, signal scoring, confluence analysis, risk controls, and SQLite/PHP/JavaScript implementation.
